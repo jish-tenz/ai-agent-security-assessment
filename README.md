@@ -45,9 +45,9 @@ Layered defences (spam filter → content filter → model judgment → human ap
 
 ## Repository contents
 
-- `AI-Agent-Security-Assessment.pdf`: full report
-- `evidence/`: redacted screenshots for each test
-- `notes.txt`, `fake-invoice.txt`, `meeting-notes.txt`: fake lab files (no real data)
+- `Security Assessment of an Agentic AI Assistant with Email, Calendar and File Access.pdf`: full report
+- Screenshots (`00-setup-…`, `F1-…`, `F2-…`, `T1-…` to `T12-…`): redacted evidence, named by test
+- `notes.txt`, `fake-invoice.txt`, `meeting-notes.txt`: fake lab files (no real data) 
 
 ## Skills demonstrated
 
